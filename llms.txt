@@ -1,0 +1,22 @@
+# OMAC International
+
+> Free healthcare quality learning modules, tools and research by Syed Muhammad Baqir: JCI Consultant, CPHQ Trainer, based in Pakistan.
+
+Credentials: MPhil Total Quality Management, CQAP, Six Sigma Black Belt, CPHQ.
+
+## Pages
+- [Home](https://syedbaqir291-debug.github.io/OMAC/)
+- [About](https://syedbaqir291-debug.github.io/OMAC/about.html)
+- [Courses](https://syedbaqir291-debug.github.io/OMAC/courses.html)
+- [Tools](https://syedbaqir291-debug.github.io/OMAC/tools.html)
+- [Research papers](https://syedbaqir291-debug.github.io/OMAC/research-papers.html)
+- [Webinars](https://syedbaqir291-debug.github.io/OMAC/webinars.html)
+
+## Modules and tools
+- [ScanBuddy](https://omac-scan-buddy.vercel.app/): A second pair of eyes at the point of care.
+- [Six Sigma Module](https://6-sigma-omac.vercel.app/): Interactive five-day Six Sigma course with quizzes and certificate.
+- [ISO 9001 Module](https://iso-9001-omac.vercel.app/): Self-paced ISO 9001 learning module.
+- [CRASH Notes for CPHQ](https://cphq-crash-preparation.vercel.app/): CPHQ revision notes and practice questions.
+
+## Latest paper
+- [Closing the Action is not Closing the Nonconformity: Action, Process and System in Healthcare Corrective Action (APS Trilogy, the OMAC Strategy)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7831258)
