@@ -20,3 +20,5 @@ Credentials: MPhil Total Quality Management, CQAP, Six Sigma Black Belt, CPHQ.
 
 ## Latest paper
 - [Closing the Action is not Closing the Nonconformity: Action, Process and System in Healthcare Corrective Action (APS Trilogy, the OMAC Strategy)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7831258)
+
+- [The Balancing Pair: Reciprocity of Balancing Measures in Healthcare Quality Indicator Sets under the IHI Model for Improvement and JCI Accreditation Standards](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7588779)
